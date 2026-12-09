@@ -163,14 +163,6 @@
     "width": 1,
     "keys": [
       {
-        "keysym": "LEFT_ALT",
-        "label": "Left Alt"
-      },
-      {
-        "keysym": "RIGHT_ALT",
-        "label": "Right Alt"
-      },
-      {
         "keysym": "LEFT_CTRL",
         "label": "Left Ctrl"
       },
@@ -187,36 +179,24 @@
         "label": "Right Shift"
       },
       {
+        "keysym": "LEFT_ALT",
+        "label": "Meta"
+      },
+      {
+        "keysym": "RIGHT_ALT",
+        "label": "Alt"
+      },
+      {
         "keysym": "LEFT_SUPER",
-        "label": "Left Super"
+        "label": "Super"
       },
       {
         "keysym": "RIGHT_SUPER",
-        "label": "Right Super"
-      },
-      {
-        "keysym": "LANGUAGE_1",
-        "label": "Left Hyper"
-      },
-      {
-        "keysym": "LANGUAGE_2",
-        "label": "Right Hyper"
-      },
-      {
-        "keysym": "LANGUAGE_4",
-        "label": "Left Meta"
-      },
-      {
-        "keysym": "LANGUAGE_3",
-        "label": "Right Meta"
+        "label": "Hyper"
       },
       {
         "keysym": "EXECUTE",
         "label": "Cmd"
-      },
-      {
-        "keysym": "NUM_LOCK",
-        "label": "Num Lock"
       }
     ]
   },
@@ -404,9 +384,57 @@
   },
   {
     "label": "Numpad",
-    "cols": 4,
+    "cols": 6,
     "width": 1,
     "keys": [
+      {
+        "keysym": "NUM_LOCK",
+        "label": "Num Lock"
+      },
+      {
+        "keysym": "NUM_7",
+        "label": "7"
+      },
+      {
+        "keysym": "NUM_8",
+        "label": "8"
+      },
+      {
+        "keysym": "NUM_9",
+        "label": "9"
+      },
+      {
+        "keysym": "NUM_MINUS",
+        "label": "-"
+      },
+      {
+        "keysym": "NUM_PLUS",
+        "label": "+"
+      },
+      {
+        "keysym": "NUM_SLASH",
+        "label": "/"
+      },
+      {
+        "keysym": "NUM_4",
+        "label": "4"
+      },
+      {
+        "keysym": "NUM_5",
+        "label": "5"
+      },
+      {
+        "keysym": "NUM_6",
+        "label": "6"
+      },
+      {
+        "keysym": "NUM_ASTERISK",
+        "label": "*"
+      },
+      {
+        "keysym": "NUM_ENTER",
+        "label": "Enter"
+      },
       {
         "keysym": "NUM_0",
         "label": "0"
@@ -424,52 +452,8 @@
         "label": "3"
       },
       {
-        "keysym": "NUM_4",
-        "label": "4"
-      },
-      {
-        "keysym": "NUM_5",
-        "label": "5"
-      },
-      {
-        "keysym": "NUM_6",
-        "label": "6"
-      },
-      {
-        "keysym": "NUM_7",
-        "label": "7"
-      },
-      {
-        "keysym": "NUM_8",
-        "label": "8"
-      },
-      {
-        "keysym": "NUM_9",
-        "label": "9"
-      },
-      {
-        "keysym": "NUM_PLUS",
-        "label": "+"
-      },
-      {
-        "keysym": "NUM_MINUS",
-        "label": "-"
-      },
-      {
-        "keysym": "NUM_ASTERISK",
-        "label": "*"
-      },
-      {
-        "keysym": "NUM_SLASH",
-        "label": "/"
-      },
-      {
         "keysym": "NUM_PERIOD",
         "label": "."
-      },
-      {
-        "keysym": "NUM_ENTER",
-        "label": "Enter"
       }
     ]
   },
@@ -534,24 +518,36 @@
   },
   {
     "label": "International",
-    "cols": 3,
+    "cols": 4,
     "width": 1,
     "keys": [
       {
+        "keysym": "LANGUAGE_1",
+        "label": "Hangul"
+      },
+      {
         "keysym": "INT4",
         "label": "Henkan"
+      },
+      {
+        "keysym": "LANGUAGE_4",
+        "label": "Hiragana"
+      },
+      {
+	"keysym": "INT2",
+	"label": "Katakana Hiragana"
+      },
+      {
+        "keysym": "LANGUAGE_2",
+        "label": "Hanja"
       },
       {
         "keysym": "INT5",
         "label": "Muhenkan"
       },
       {
-	"keysym": "INT3",
-	"label": "Yen"
-      },
-      {
-	"keysym": "INT2",
-	"label": "Katakana Hiragana"
+        "keysym": "LANGUAGE_3",
+        "label": "Katakana"
       },
       {
         "keysym": "LANGUAGE_5",
